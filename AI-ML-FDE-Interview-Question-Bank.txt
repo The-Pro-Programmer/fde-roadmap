@@ -1,0 +1,56 @@
+What is the difference between a list, tuple, set and dictionary in Python?
+
+1. List
+A List is an ordered, mutable collection that stores multiple elements and allows duplicates.
+- Maintains insertion order.
+- Supports indexing and slicing.
+- Allows duplicate values.
+- Can store heterogeneous data types.
+- Elements can be added, removed or modified.
+
+2. Tuple
+A Tuple is an ordered, immutable collection that stores multiple elements and allows duplicates.
+- Maintains insertion order.
+- Supports indexing and slicing.
+- Allows duplicate values.
+- Can store heterogeneous data types.
+- Cannot be modified after creation.
+- Can be used as a dictionary key if all its elements are hashable.
+
+3. Set
+A Set is an unordered, mutable collection of unique, hashable elements.
+- Does not support positional indexing or slicing.
+- Automatically eliminates duplicate elements.
+- Supports adding and removing elements.
+- Supports mathematical operations such as union, intersection and difference.
+- Elements must be hashable.
+
+4. Dictionary
+A Dictionary is a mutable collection of key-value pairs, where each key is unique and hashable.
+- Preserves insertion order.
+- Stores data as key-value pairs.
+- Keys must be unique and hashable.
+- Values can be duplicated and can contain different data types.
+- Supports adding, updating and deleting key-value pairs.
+- Provides efficient lookup using keys. 
+
+--------------------------------------------------
+List Slicing:
+
+List slicing is a technique used to extract a portion of a list by specifying a range of indices. It returns a new list containing the selected elements while leaving the original list unchanged.
+
+Syntax:
+list_name[start : end : step]
+
+fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes", "Kiwi"]
+print(fruits[2:5])
+
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
+--------------------------------------------------
