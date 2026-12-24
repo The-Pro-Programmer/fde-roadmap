@@ -46,7 +46,20 @@ fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes", "Kiwi"]
 print(fruits[2:5])
 
 --------------------------------------------------
+What is the difference between mutable and immutable objects in Python?
+
+
+
 --------------------------------------------------
+What makes an LLM different from traditional machine learning models?
+
+Traditional machine learning models are there for specific task
+LLM are general purpose
+
+1. Training approach: Traditional ML models are generally trained for specific tasks using task-specific datasets. LLMs are typically pretrained on massive text datasets to learn general language patterns.
+2. Transferability: LLMs can perform multiple tasks using instructions and examples in prompts, without necessarily retraining the model.
+3. Architecture and capabilities: Modern LLMs commonly use Transformer architectures and can perform text generation, summarization, reasoning-like tasks, translation, and code generation.
+
 --------------------------------------------------
 --------------------------------------------------
 --------------------------------------------------
